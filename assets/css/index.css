@@ -448,7 +448,7 @@
 }
 
 .server-item-icon1 {
-  background-image: url("/assets/img/icon-网页设计.svg");
+  background-image: url("/MyWeb/assets/img/icon-网页设计.svg");
   width: 40px;
   height: 40px;
   transition: all 0.3s ease-in-out;
@@ -456,60 +456,60 @@
 }
 
 .server-item-icon1:hover {
-  background-image: url("/assets/img/icon-网页设计-active.svg");
+  background-image: url("/MyWeb/assets/img/icon-网页设计-active.svg");
   scale: 1.1;
   transition: all 0.3s ease;
   filter: brightness(1.2);
 }
 
 .server-item-icon2 {
-  background-image: url("/assets/img/icon-移动端设计.svg");
+  background-image: url("/MyWeb/assets/img/icon-移动端设计.svg");
   width: 40px;
   height: 40px;
   transition: all 0.3s ease-in-out;
 }
 
 .server-item-icon2:hover {
-  background-image: url("/assets/img/icon-移动端设计-active.svg");
+  background-image: url("/MyWeb/assets/img/icon-移动端设计-active.svg");
   scale: 1.1;
   transition: all 0.3s ease;
 }
 
 .server-item-icon3 {
-  background-image: url("/assets/img/icon-B端设计.svg");
+  background-image: url("/MyWeb/assets/img/icon-B端设计.svg");
   width: 40px;
   height: 40px;
   transition: all 0.3s ease-in-out;
 }
 
 .server-item-icon3:hover {
-  background-image: url("/assets/img/icon-B端设计-active.svg");
+  background-image: url("/MyWeb/assets/img/icon-B端设计-active.svg");
   scale: 1.1;
   transition: all 0.3s ease;
 }
 
 .server-item-icon4 {
-  background-image: url("/assets/img/icon-交互设计.svg");
+  background-image: url("/MyWeb/assets/img/icon-交互设计.svg");
   width: 40px;
   height: 40px;
   transition: all 0.3s ease-in-out;
 }
 
 .server-item-icon4:hover {
-  background-image: url("/assets/img/icon-交互设计-active.svg");
+  background-image: url("/MyWeb/assets/img/icon-交互设计-active.svg");
   scale: 1.1;
   transition: all 0.3s ease;
 }
 
 .server-item-icon5 {
-  background-image: url("/assets/img/icon-规范定义.svg");
+  background-image: url("/MyWeb/assets/img/icon-规范定义.svg");
   width: 40px;
   height: 40px;
   transition: all 0.3s ease-in-out;
 }
 
 .server-item-icon5:hover {
-  background-image: url("/assets/img/icon-规范定义-active.svg");
+  background-image: url("/MyWeb/assets/img/icon-规范定义-active.svg");
   scale: 1.1;
   transition: all 0.3s ease;
 }
