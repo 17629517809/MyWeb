@@ -1,0 +1,64 @@
+<svg width="1198" height="363" viewBox="0 0 1198 363" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle opacity="0.5" cx="158" cy="283" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1041 321)" fill="white"/>
+<circle opacity="0.5" cx="123" cy="230" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1076 268)" fill="white"/>
+<circle opacity="0.5" cx="250" cy="250" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 949 288)" fill="white"/>
+<circle opacity="0.5" cx="41" cy="201" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1158 239)" fill="white"/>
+<circle opacity="0.5" cx="70" cy="324" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="249" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1198 287)" fill="white"/>
+<circle opacity="0.5" cx="287" cy="138" r="1" fill="white"/>
+<circle opacity="0.5" cx="531" cy="138" r="1" fill="white"/>
+<circle opacity="0.5" cx="432" cy="1" r="1" fill="white"/>
+<circle opacity="0.5" cx="387" cy="189" r="1" fill="white"/>
+<circle opacity="0.5" cx="168" cy="191" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1031 229)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 754 237)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 537 227)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 133 278)" fill="white"/>
+<circle opacity="0.5" cx="138" cy="64" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1061 102)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 784 110)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 567 100)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 163 151)" fill="white"/>
+<circle opacity="0.5" cx="49" cy="33" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1150 71)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 873 79)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 656 69)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 252 120)" fill="white"/>
+<circle opacity="0.5" cx="3" cy="103" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1196 141)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 919 149)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 702 139)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 298 190)" fill="white"/>
+<circle opacity="0.5" cx="295" cy="211" r="1" fill="white"/>
+<circle opacity="0.5" cx="86" cy="162" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1113 200)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 836 208)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 619 198)" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 215 249)" fill="white"/>
+<circle opacity="0.5" cx="77" cy="262" r="1" fill="white"/>
+<circle opacity="0.5" cx="1" cy="1" r="1" transform="matrix(-1 0 0 1 1122 300)" fill="white"/>
+<g filter="url(#filter0_d_1405_3087)">
+<path d="M598.877 261C717.119 261 829.878 284.469 932.754 327H265C367.876 284.469 480.635 261 598.877 261Z" fill="url(#paint0_linear_1405_3087)" shape-rendering="crispEdges"/>
+</g>
+<defs>
+<filter id="filter0_d_1405_3087" x="205" y="177" width="787.754" height="186" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-24"/>
+<feGaussianBlur stdDeviation="30"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.356863 0 0 0 0 0.376471 0 0 0 0 0.811765 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1405_3087"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1405_3087" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1405_3087" x1="598.877" y1="261" x2="598.877" y2="327" gradientUnits="userSpaceOnUse">
+<stop stop-color="#575DDE" stop-opacity="0.05"/>
+<stop offset="1" stop-color="#00023B" stop-opacity="0.05"/>
+</linearGradient>
+</defs>
+</svg>
